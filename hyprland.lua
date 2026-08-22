@@ -202,53 +202,6 @@ hl.config({
 --------------------------------------------------------------------------------
 
 
-hl.config({
-	dwindle = {
-		preserve_split = true,
-		-- You probably want this
-		force_split = 1,
-	},
-})
-
-
---------------------------------------------------------------------------------
-
-
-hl.config({
-	master = {
-		new_status = "master",
-	},
-})
-
-
---------------------------------------------------------------------------------
-
-
-hl.config({
-	misc = {
-		middle_click_paste = false,
-		force_default_wallpaper = 0,
-		disable_hyprland_logo = true,
-	},
-})
-
-
---------------------------------------------------------------------------------
-
-
-hl.config({
-	cursor = {
-		zoom_factor = 1,
-		zoom_rigid = false,
-		zoom_disable_aa = true,
-		hotspot_padding = 1,
-	},
-})
-
-
---------------------------------------------------------------------------------
-
-
 -- Decorations
 hl.config({
 	decoration = {
@@ -296,6 +249,53 @@ hl.config({
 		--	   color = "rgba(1a1a1aee)",
 		-- },
 	}
+})
+
+
+--------------------------------------------------------------------------------
+
+
+hl.config({
+	dwindle = {
+		preserve_split = true,
+		-- You probably want this
+		force_split = 1,
+	},
+})
+
+
+--------------------------------------------------------------------------------
+
+
+hl.config({
+	master = {
+		new_status = "master",
+	},
+})
+
+
+--------------------------------------------------------------------------------
+
+
+hl.config({
+	misc = {
+		middle_click_paste = false,
+		force_default_wallpaper = 0,
+		disable_hyprland_logo = true,
+	},
+})
+
+
+--------------------------------------------------------------------------------
+
+
+hl.config({
+	cursor = {
+		zoom_factor = 1,
+		zoom_rigid = false,
+		zoom_disable_aa = true,
+		hotspot_padding = 1,
+	},
 })
 
 

@@ -1,0 +1,5 @@
+# !!! Dont forget to add '/' at the end of the path.
+default_path="$HOME/custom/wallpaper/"
+
+style_day=""
+style_night="color-night.jpg"

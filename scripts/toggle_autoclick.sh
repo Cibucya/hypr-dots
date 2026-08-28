@@ -1,10 +1,10 @@
 #!/bin/bash
 
-BINARY="/home/bucya/projects/autoclicker/autoclicker"
+BINARY="/home/bucya/projects/autoclicker/old/clickalka"
 
-if pgrep -x "autoclicker" > /dev/null
+if pgrep -x "clickalka" > /dev/null
 then
-    pkill -x "autoclicker"
+    pkill -x "clickalka"
     # The error you saw (ServiceUnknown) usually means a notification daemon isn't running
     # We will wrap it in a check so it doesn't break the script
     notify-send "Autoclicker" "Stopped" -t 1000 || echo "Stopped"

@@ -15,7 +15,8 @@ hl.monitor({
 	output = "",
 	mode = "2560x1440@180",
 	position = "auto",
-	scale = "auto"
+	-- scale = "auto"
+	scale = 1.2
 })
 
 
@@ -159,7 +160,7 @@ hl.config({
 	general = {
 		gaps_in = 5,
 		gaps_out = 10,
-		border_size = 1,
+		border_size = 0,
 		resize_on_border = false,
 		allow_tearing = true, -- This thing may cause issues in games or something
 		layout = "dwindle",
@@ -381,6 +382,15 @@ hl.animation({ leaf = "zoomFactor", enabled = true, speed = 3.0, bezier = "stand
 hl.window_rule({ name = "suppress_maximize", match = { class = ".*" }, suppress_event = "maximize" })
 
 -- XWayland
+hl.config({
+	-- Fixes pixalization in xwayland-rendered application (e.g. steam, spotify,
+	-- etc.)
+	xwayland = {
+		force_zero_scaling = true
+	}
+})
+
+
 hl.window_rule({
 	name = "fix_xwayland_dragging",
 	match = { class = ".*", title = "^$", xwayland = true, float = true, fullscreen = false, pin = false },
@@ -389,7 +399,7 @@ hl.window_rule({
 
 -- Layer Rules
 hl.layer_rule({ match = { namespace = "rofi" },		  blur = true, ignore_alpha = 0.0 })
-hl.layer_rule({ match = { namespace = "quickshell" }, blur = true })
+--hl.layer_rule({ match = { namespace = "quickshell" }, blur = true })
 
 -- Appearance
 hl.window_rule({ name = "opacity_nautilus", match = { class = "^(org.gnome.Nautilus)$" }, opacity = "0.95 0.85" })

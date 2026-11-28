@@ -222,7 +222,7 @@ hl.config({
 				aberration = 0.25,
 				bulb = 30.0,
 				clarity = 0.2,
-				refraction = 48
+				refraction = 48,
 			},
 			xray = true,
 			special = true,
@@ -248,6 +248,17 @@ hl.config({
 			-- offset = "0 4",
 			render_power = 4,
 			color = "rgba(00000064)",
+		},
+
+		wobble = {
+			enabled = false,
+			mesh = 20,
+			stiffness = 1000,
+			damping = 40,
+			mass = 0.0001,
+			intensity = 0.3,
+			value_epsilon = 1,
+			velocity_epsilon = 2,
 		},
 
 		-- shadow = {

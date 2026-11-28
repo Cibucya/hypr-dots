@@ -16,7 +16,7 @@ hl.monitor({
 	mode = "2560x1440@180",
 	position = "auto",
 	-- scale = "auto"
-	scale = 1.2
+	scale = 1.25
 })
 
 
@@ -217,6 +217,13 @@ hl.config({
 		-- https://github.com/end-4/dots-hyprland/blob/main/dots/.config/hypr/hyprland/general.lua
 		blur = {
 			enabled = true,
+			variant = "acrylic",
+			acrylic = {
+				aberration = 0.25,
+				bulb = 30.0,
+				clarity = 0.2,
+				refraction = 48
+			},
 			xray = true,
 			special = true,
 			new_optimizations = true,
@@ -239,7 +246,7 @@ hl.config({
 			-- ignore_window = true,
 			range = 50,
 			-- offset = "0 4",
-			render_power = 10,
+			render_power = 4,
 			color = "rgba(00000064)",
 		},
 
